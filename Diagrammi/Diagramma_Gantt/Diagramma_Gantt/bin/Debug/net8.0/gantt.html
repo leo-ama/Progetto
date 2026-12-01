@@ -1,0 +1,156 @@
+﻿<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diagramma di Gantt - Sito per ricette</title>
+<style>
+
+body { font-family: Arial, sans-serif; margin: 24px; color: #222; }
+h1 { font-size: 22px; }
+.info { margin-bottom: 16px; font-size: 14px; line-height: 1.5; }
+.gantt { min-width: 700px; }
+.riga { display: grid; grid-template-columns: 220px 1fr; align-items: center; border-bottom: 1px solid #eee; }
+.nome { font-size: 13px; padding: 6px 8px; }
+.nome.critica { font-weight: bold; color: #b00020; }
+.asse { display: flex; }
+.asse div { flex: 1; text-align: center; font-size: 11px; color: #666; padding: 4px 0; }
+.pista { position: relative; height: 28px; border-right: 1px solid #ddd;
+         background-image: linear-gradient(to right, #ddd 1px, transparent 1px);
+         background-size: calc(100% / var(--giorni)) 100%; }
+.barra { position: absolute; top: 4px; height: 20px; border-radius: 3px; background: #1976d2;
+         color: #fff; font-size: 11px; line-height: 20px; text-align: center; }
+.barra.critica { background: #d32f2f; }
+.margine { position: absolute; top: 11px; height: 6px;
+           background: repeating-linear-gradient(45deg, #bbb, #bbb 3px, #eee 3px, #eee 6px); }
+.legenda { display: flex; gap: 20px; margin-top: 16px; font-size: 13px; }
+.legenda span::before { content: ''; display: inline-block; width: 16px; height: 10px;
+                        margin-right: 6px; vertical-align: middle; }
+.l-critica::before { background: #d32f2f; }
+.l-normale::before { background: #1976d2; }
+.l-margine::before { background: repeating-linear-gradient(45deg, #bbb, #bbb 3px, #eee 3px, #eee 6px); }
+
+</style>
+</head>
+<body>
+<h1>Diagramma di Gantt - Sito per ricette</h1>
+<div class="info">
+Durata totale: <b>22 giorni</b><br>
+Percorso critico: Analisi requisiti -&gt; Casi uso -&gt; Schema ER -&gt; Progetto database -&gt; Backend -&gt; Integrazione -&gt; Test -&gt; Consegna
+</div>
+<div class="gantt" style="--giorni:22">
+<div class="riga"><div class="nome"></div><div class="asse">
+<div>1</div>
+<div>2</div>
+<div>3</div>
+<div>4</div>
+<div>5</div>
+<div>6</div>
+<div>7</div>
+<div>8</div>
+<div>9</div>
+<div>10</div>
+<div>11</div>
+<div>12</div>
+<div>13</div>
+<div>14</div>
+<div>15</div>
+<div>16</div>
+<div>17</div>
+<div>18</div>
+<div>19</div>
+<div>20</div>
+<div>21</div>
+<div>22</div>
+</div></div>
+<div class="riga">
+  <div class="nome critica">Analisi requisiti</div>
+  <div class="pista">
+    <div class="barra critica" title="ES=0  EF=3  LS=0  LF=3  margine=0" style="left:0%;width:13.636%">3</div>
+  </div>
+</div>
+<div class="riga">
+  <div class="nome critica">Casi uso</div>
+  <div class="pista">
+    <div class="barra critica" title="ES=3  EF=5  LS=3  LF=5  margine=0" style="left:13.636%;width:9.091%">2</div>
+  </div>
+</div>
+<div class="riga">
+  <div class="nome">Analisi SWOT</div>
+  <div class="pista">
+    <div class="margine" style="left:18.182%;width:68.182%"></div>
+    <div class="barra" title="ES=3  EF=4  LS=18  LF=19  margine=15" style="left:13.636%;width:4.545%">1</div>
+  </div>
+</div>
+<div class="riga">
+  <div class="nome">Diagramma classi</div>
+  <div class="pista">
+    <div class="margine" style="left:31.818%;width:4.545%"></div>
+    <div class="barra" title="ES=5  EF=7  LS=6  LF=8  margine=1" style="left:22.727%;width:9.091%">2</div>
+  </div>
+</div>
+<div class="riga">
+  <div class="nome critica">Schema ER</div>
+  <div class="pista">
+    <div class="barra critica" title="ES=5  EF=8  LS=5  LF=8  margine=0" style="left:22.727%;width:13.636%">3</div>
+  </div>
+</div>
+<div class="riga">
+  <div class="nome">Mockup interfaccia</div>
+  <div class="pista">
+    <div class="margine" style="left:40.909%;width:9.091%"></div>
+    <div class="barra" title="ES=5  EF=9  LS=7  LF=11  margine=2" style="left:22.727%;width:18.182%">4</div>
+  </div>
+</div>
+<div class="riga">
+  <div class="nome critica">Progetto database</div>
+  <div class="pista">
+    <div class="barra critica" title="ES=8  EF=10  LS=8  LF=10  margine=0" style="left:36.364%;width:9.091%">2</div>
+  </div>
+</div>
+<div class="riga">
+  <div class="nome critica">Backend</div>
+  <div class="pista">
+    <div class="barra critica" title="ES=10  EF=16  LS=10  LF=16  margine=0" style="left:45.455%;width:27.273%">6</div>
+  </div>
+</div>
+<div class="riga">
+  <div class="nome">Frontend</div>
+  <div class="pista">
+    <div class="margine" style="left:63.636%;width:9.091%"></div>
+    <div class="barra" title="ES=9  EF=14  LS=11  LF=16  margine=2" style="left:40.909%;width:22.727%">5</div>
+  </div>
+</div>
+<div class="riga">
+  <div class="nome critica">Integrazione</div>
+  <div class="pista">
+    <div class="barra critica" title="ES=16  EF=18  LS=16  LF=18  margine=0" style="left:72.727%;width:9.091%">2</div>
+  </div>
+</div>
+<div class="riga">
+  <div class="nome critica">Test</div>
+  <div class="pista">
+    <div class="barra critica" title="ES=18  EF=21  LS=18  LF=21  margine=0" style="left:81.818%;width:13.636%">3</div>
+  </div>
+</div>
+<div class="riga">
+  <div class="nome">Documentazione README</div>
+  <div class="pista">
+    <div class="margine" style="left:45.455%;width:50%"></div>
+    <div class="barra" title="ES=8  EF=10  LS=19  LF=21  margine=11" style="left:36.364%;width:9.091%">2</div>
+  </div>
+</div>
+<div class="riga">
+  <div class="nome critica">Consegna</div>
+  <div class="pista">
+    <div class="barra critica" title="ES=21  EF=22  LS=21  LF=22  margine=0" style="left:95.455%;width:4.545%">1</div>
+  </div>
+</div>
+</div>
+<div class="legenda">
+<span class="l-critica">Attivita' critica (margine 0)</span>
+<span class="l-normale">Attivita' non critica</span>
+<span class="l-margine">Margine (puo' slittare senza ritardare il progetto)</span>
+</div>
+</body>
+</html>

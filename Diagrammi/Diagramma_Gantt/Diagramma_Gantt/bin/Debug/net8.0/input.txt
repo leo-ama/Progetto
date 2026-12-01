@@ -1,0 +1,14 @@
+13
+Analisi_requisiti - 3
+Casi_uso Analisi_requisiti 2
+Analisi_SWOT Analisi_requisiti 1
+Diagramma_classi Casi_uso 2
+Schema_ER Casi_uso 3
+Mockup_interfaccia Casi_uso 4
+Progetto_database Diagramma_classi,Schema_ER 2
+Backend Progetto_database 6
+Frontend Mockup_interfaccia 5
+Integrazione Backend,Frontend 2
+Test Integrazione 3
+Documentazione_README Analisi_SWOT,Diagramma_classi,Schema_ER 2
+Consegna Test,Documentazione_README 1

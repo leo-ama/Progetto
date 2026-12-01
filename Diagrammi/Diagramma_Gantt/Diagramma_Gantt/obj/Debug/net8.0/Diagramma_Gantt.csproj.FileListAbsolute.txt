@@ -1,0 +1,14 @@
+C:\Users\amadini.22193\Documents\Diagramma_Gantt\Diagramma_Gantt\bin\Debug\net8.0\Diagramma_Gantt.exe
+C:\Users\amadini.22193\Documents\Diagramma_Gantt\Diagramma_Gantt\bin\Debug\net8.0\Diagramma_Gantt.deps.json
+C:\Users\amadini.22193\Documents\Diagramma_Gantt\Diagramma_Gantt\bin\Debug\net8.0\Diagramma_Gantt.runtimeconfig.json
+C:\Users\amadini.22193\Documents\Diagramma_Gantt\Diagramma_Gantt\bin\Debug\net8.0\Diagramma_Gantt.dll
+C:\Users\amadini.22193\Documents\Diagramma_Gantt\Diagramma_Gantt\bin\Debug\net8.0\Diagramma_Gantt.pdb
+C:\Users\amadini.22193\Documents\Diagramma_Gantt\Diagramma_Gantt\obj\Debug\net8.0\Diagramma_Gantt.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\amadini.22193\Documents\Diagramma_Gantt\Diagramma_Gantt\obj\Debug\net8.0\Diagramma_Gantt.AssemblyInfoInputs.cache
+C:\Users\amadini.22193\Documents\Diagramma_Gantt\Diagramma_Gantt\obj\Debug\net8.0\Diagramma_Gantt.AssemblyInfo.cs
+C:\Users\amadini.22193\Documents\Diagramma_Gantt\Diagramma_Gantt\obj\Debug\net8.0\Diagramma_Gantt.csproj.CoreCompileInputs.cache
+C:\Users\amadini.22193\Documents\Diagramma_Gantt\Diagramma_Gantt\obj\Debug\net8.0\Diagramma_Gantt.dll
+C:\Users\amadini.22193\Documents\Diagramma_Gantt\Diagramma_Gantt\obj\Debug\net8.0\refint\Diagramma_Gantt.dll
+C:\Users\amadini.22193\Documents\Diagramma_Gantt\Diagramma_Gantt\obj\Debug\net8.0\Diagramma_Gantt.pdb
+C:\Users\amadini.22193\Documents\Diagramma_Gantt\Diagramma_Gantt\obj\Debug\net8.0\Diagramma_Gantt.genruntimeconfig.cache
+C:\Users\amadini.22193\Documents\Diagramma_Gantt\Diagramma_Gantt\obj\Debug\net8.0\ref\Diagramma_Gantt.dll
